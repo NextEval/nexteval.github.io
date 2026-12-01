@@ -1,10 +1,10 @@
 {
  "schema": "nexteval.site-source/1",
  "source_repository": "NextEval/nexteval-bench-website",
- "source_commit": "fbc5647ee7c59033f30e0d1805d37b5327b6aa53",
- "tag": "site-primary192-waffle-cost-totals-20261112",
+ "source_commit": "fe282a7c3d6700909fcf5bd82d63b850f50b43af",
+ "tag": "site-primary192-matrix-redesign-20261201",
  "snapshot_id": "web-ffdd187da8339d652019d0d2",
- "manifest_sha256": "ee1c0600d2f57e4a81e74eb542355bbff3232cc61ee195fba14029fecaecfae4",
+ "manifest_sha256": "c423735f86ba62305b5226493ab8c08a0776be29fe7f50331034891df1c9e2e7",
  "displayed_groups": {
   "nexteval-u5-perturbed-noisy@1": 45,
   "nexteval-u5-perturbed-random-nan@1": 45,
@@ -13,25 +13,25 @@
  },
  "release": {
   "repository": "NextEval/nexteval.github.io",
-  "tag": "site-primary192-waffle-cost-totals-20261112",
-  "name": "site-results-2bd5bbcf9e1a6033c435af5fdea33efe6ad18871a337975c2344b6c5f6d94a7a.tar.gz",
-  "url": "https://github.com/NextEval/nexteval.github.io/releases/download/site-primary192-waffle-cost-totals-20261112/site-results-2bd5bbcf9e1a6033c435af5fdea33efe6ad18871a337975c2344b6c5f6d94a7a.tar.gz",
-  "sha256": "2bd5bbcf9e1a6033c435af5fdea33efe6ad18871a337975c2344b6c5f6d94a7a",
-  "bytes": 48664287,
-  "release_id": 442530421,
-  "asset_id": 738198437
+  "tag": "site-primary192-matrix-redesign-20261201",
+  "name": "site-results-2eb07e081f01faedf506a47e70e4a6e0ab309d82244305fa213bbcd85c17302b.tar.gz",
+  "url": "https://github.com/NextEval/nexteval.github.io/releases/download/site-primary192-matrix-redesign-20261201/site-results-2eb07e081f01faedf506a47e70e4a6e0ab309d82244305fa213bbcd85c17302b.tar.gz",
+  "sha256": "2eb07e081f01faedf506a47e70e4a6e0ab309d82244305fa213bbcd85c17302b",
+  "bytes": 48668574,
+  "release_id": 464416840,
+  "asset_id": 816288055
  },
  "hf": {
   "repo_id": "NextEval/nexteval-bench-web",
   "private": true,
-  "revision": "627737debef4836543f568225086cc17d67d18d0",
-  "tag": "site-primary192-waffle-cost-totals-20261112",
-  "path": "releases/site-primary192-waffle-cost-totals-20261112/"
+  "revision": "667b4c1d5b36c5b6b9cad47c736a85f9bbea684d",
+  "tag": "site-primary192-matrix-redesign-20261201",
+  "path": "releases/site-primary192-matrix-redesign-20261201/"
  },
  "files": {
   "app.mjs": {
-   "bytes": 94515,
-   "sha256": "61cb89a6fb622174697351c5121c0a8d02c6c60c69aaa3d7d46b58b8c9e07073"
+   "bytes": 98395,
+   "sha256": "b4fba23ceb47d66e3539cdbef59b1636010137a221f12930f45a992d2f1f5e24"
   },
   "chart.mjs": {
    "bytes": 10552,
@@ -1760,6 +1760,10 @@
   "logratio.mjs": {
    "bytes": 532,
    "sha256": "a21cc24dd8093b959336d35519ec4f2070a74b72b22cc101a5075ee019acb100"
+  },
+  "matrix.css": {
+   "bytes": 13489,
+   "sha256": "8b509a9149dd7b8019a3141b3ac12f1dbf976b345b389776713d46d9d73eb2e7"
   },
   "model.mjs": {
    "bytes": 9707,

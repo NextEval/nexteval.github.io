@@ -5,7 +5,7 @@ import { pathToFileURL, fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
 
 export const SITE_CODE = Object.freeze(['app.mjs', 'chart.mjs', 'frontier.css', 'frontier.mjs', 'icons.mjs', 'identities.mjs', 'index.html', 'logos.mjs',
-  'logratio.mjs', 'model.mjs', 'pair.css', 'pareto.mjs', 'plan.mjs', 'presentation.mjs', 'profile-figures.mjs', 'releases.mjs', 'results.css', 'scores.mjs', 'usage.mjs',
+  'logratio.mjs', 'matrix.css', 'model.mjs', 'pair.css', 'pareto.mjs', 'plan.mjs', 'presentation.mjs', 'profile-figures.mjs', 'releases.mjs', 'results.css', 'scores.mjs', 'usage.mjs',
   'waffle.css', 'waffle.mjs']);
 const PAIR_TOLERANCES = ['0.1', '0.001', '1e-06', '1e-09'];
 const FORBIDDEN_KEY = /^(evidence_refs|sources|limitations|reference|cohort|engine|archive_id|canonical_archive_id|attempt_id|instance_seed|source_agent_config_ids?|execution_environment|reviewed_terminal_evidence|runtime_status|runtime_status_counts|actual_timeout_s|actual_timeout_counts|initial_value|profile_initial_value|primary_protocol|registry_commit|selection_sha256|usage_sources|by_tolerance|notes|.*sha256.*|.*_sha)$/;
