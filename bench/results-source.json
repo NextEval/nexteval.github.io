@@ -1,10 +1,10 @@
 {
  "schema": "nexteval.site-source/1",
  "source_repository": "NextEval/nexteval-bench-website",
- "source_commit": "fe282a7c3d6700909fcf5bd82d63b850f50b43af",
- "tag": "site-primary192-matrix-redesign-20261201",
+ "source_commit": "2201e169424d0478f21e6a81e42f7c8f1e86909d",
+ "tag": "site-primary192-matrix-redesign-20261201b",
  "snapshot_id": "web-ffdd187da8339d652019d0d2",
- "manifest_sha256": "c423735f86ba62305b5226493ab8c08a0776be29fe7f50331034891df1c9e2e7",
+ "manifest_sha256": "5b19a3bd52ecd94299c6648baeb4d8971702ac80f4db4ae55779a600babe4b60",
  "displayed_groups": {
   "nexteval-u5-perturbed-noisy@1": 45,
   "nexteval-u5-perturbed-random-nan@1": 45,
@@ -13,20 +13,20 @@
  },
  "release": {
   "repository": "NextEval/nexteval.github.io",
-  "tag": "site-primary192-matrix-redesign-20261201",
-  "name": "site-results-2eb07e081f01faedf506a47e70e4a6e0ab309d82244305fa213bbcd85c17302b.tar.gz",
-  "url": "https://github.com/NextEval/nexteval.github.io/releases/download/site-primary192-matrix-redesign-20261201/site-results-2eb07e081f01faedf506a47e70e4a6e0ab309d82244305fa213bbcd85c17302b.tar.gz",
-  "sha256": "2eb07e081f01faedf506a47e70e4a6e0ab309d82244305fa213bbcd85c17302b",
-  "bytes": 48668574,
-  "release_id": 464416840,
-  "asset_id": 816288055
+  "tag": "site-primary192-matrix-redesign-20261201b",
+  "name": "site-results-7c853bfa2b55a88d477e36f54cdbf71e4daf92e2b4a6cbbb89bcb0e3e0f38a0b.tar.gz",
+  "url": "https://github.com/NextEval/nexteval.github.io/releases/download/site-primary192-matrix-redesign-20261201b/site-results-7c853bfa2b55a88d477e36f54cdbf71e4daf92e2b4a6cbbb89bcb0e3e0f38a0b.tar.gz",
+  "sha256": "7c853bfa2b55a88d477e36f54cdbf71e4daf92e2b4a6cbbb89bcb0e3e0f38a0b",
+  "bytes": 48668591,
+  "release_id": 464448116,
+  "asset_id": 816399893
  },
  "hf": {
   "repo_id": "NextEval/nexteval-bench-web",
   "private": true,
-  "revision": "667b4c1d5b36c5b6b9cad47c736a85f9bbea684d",
-  "tag": "site-primary192-matrix-redesign-20261201",
-  "path": "releases/site-primary192-matrix-redesign-20261201/"
+  "revision": "d8ac7735f0aed550326d1fdee9bd9d5a3a3fe7d4",
+  "tag": "site-primary192-matrix-redesign-20261201b",
+  "path": "releases/site-primary192-matrix-redesign-20261201b/"
  },
  "files": {
   "app.mjs": {
@@ -1762,8 +1762,8 @@
    "sha256": "a21cc24dd8093b959336d35519ec4f2070a74b72b22cc101a5075ee019acb100"
   },
   "matrix.css": {
-   "bytes": 13489,
-   "sha256": "8b509a9149dd7b8019a3141b3ac12f1dbf976b345b389776713d46d9d73eb2e7"
+   "bytes": 13543,
+   "sha256": "835c50dd83c0a67132f59fc74572df20d8506fd7daa8a76bfe1cdccbe39cef7b"
   },
   "model.mjs": {
    "bytes": 9707,
