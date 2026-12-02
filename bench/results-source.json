@@ -1,10 +1,10 @@
 {
  "schema": "nexteval.site-source/1",
  "source_repository": "NextEval/nexteval-bench-website",
- "source_commit": "806030369109d4942d4e28efcd76af6ae842c620",
- "tag": "site-primary216-20261202",
+ "source_commit": "0948f1ea9b98780c62888bff83dd8ebd6d820880",
+ "tag": "site-primary216-icons-20261202",
  "snapshot_id": "web-6c58af49cfea235775d47329",
- "manifest_sha256": "6da9c1b90ec13ae6a9637d109db2dab7bc078a32351d0e916c27785767460d36",
+ "manifest_sha256": "07fe0d997294e624c6b12fc2304760fcf36bc3846d292d9bf0e28c830099069e",
  "displayed_groups": {
   "nexteval-u5-perturbed-noisy@1": 51,
   "nexteval-u5-perturbed-random-nan@1": 51,
@@ -13,25 +13,25 @@
  },
  "release": {
   "repository": "NextEval/nexteval.github.io",
-  "tag": "site-primary216-20261202",
-  "name": "site-results-e19bae098379fad69f6eabe0adf576d93b4e122b7de16de4f689b3c9a18541aa.tar.gz",
-  "url": "https://github.com/NextEval/nexteval.github.io/releases/download/site-primary216-20261202/site-results-e19bae098379fad69f6eabe0adf576d93b4e122b7de16de4f689b3c9a18541aa.tar.gz",
-  "sha256": "e19bae098379fad69f6eabe0adf576d93b4e122b7de16de4f689b3c9a18541aa",
-  "bytes": 55100090,
-  "release_id": 465771754,
-  "asset_id": 820422759
+  "tag": "site-primary216-icons-20261202",
+  "name": "site-results-766d248aec89654eedd8611344300ab5669b12ecdc7607ef603d5105090cb5a8.tar.gz",
+  "url": "https://github.com/NextEval/nexteval.github.io/releases/download/site-primary216-icons-20261202/site-results-766d248aec89654eedd8611344300ab5669b12ecdc7607ef603d5105090cb5a8.tar.gz",
+  "sha256": "766d248aec89654eedd8611344300ab5669b12ecdc7607ef603d5105090cb5a8",
+  "bytes": 55101359,
+  "release_id": 465795505,
+  "asset_id": 820513943
  },
  "hf": {
   "repo_id": "NextEval/nexteval-bench-web",
   "private": true,
-  "revision": "ca1e1ede125bbda661bb002e60f6b66aa045e7e1",
-  "tag": "site-primary216-20261202",
-  "path": "releases/site-primary216-20261202/"
+  "revision": "6aa53e93aa83ab8e61d405159d20d4c116f1d260",
+  "tag": "site-primary216-icons-20261202",
+  "path": "releases/site-primary216-icons-20261202/"
  },
  "files": {
   "app.mjs": {
-   "bytes": 98522,
-   "sha256": "09eddc0f580631c6fbe9497e17f953d75cbbe502a7c18260b3fa882fb8240320"
+   "bytes": 98603,
+   "sha256": "7679af7564455d5350fd744f1e8d49c2f3c4830aebb692da035ef9dfbb9e2499"
   },
   "chart.mjs": {
    "bytes": 10552,
@@ -1762,8 +1762,8 @@
    "sha256": "19e6edb164b199e83f2824b28142411a7f38759e7965d24222c7cce4b8e14141"
   },
   "frontier.mjs": {
-   "bytes": 35801,
-   "sha256": "15b08ad6d6f4bc6ff9ecdd17db25ae2d00e033c1b2e5585100f78700e2e76ae6"
+   "bytes": 35796,
+   "sha256": "84a374e1eae214d90fe00c2d2bbc07a971741e24265fac57f9cb88ad7beb049d"
   },
   "icons.mjs": {
    "bytes": 488,
@@ -1778,8 +1778,8 @@
    "sha256": "2155a232c37ba437809d4e23ade8507a532b914c474d6c8abf0d92d177182dab"
   },
   "logos.mjs": {
-   "bytes": 11051,
-   "sha256": "df93ceb803cb04c1e2d20fa653be5c33170d3637e8e934bc39d384e6e6d0ab26"
+   "bytes": 13469,
+   "sha256": "13183094e133aba66aacaa8e716d98cb551c0e2645d36767f8b38cd32158a050"
   },
   "logratio.mjs": {
    "bytes": 532,
@@ -1834,8 +1834,8 @@
    "sha256": "788569c63ac5d1ad23015e28efc32ec42a4306defd6d9690b8677d2739582810"
   },
   "waffle.mjs": {
-   "bytes": 31117,
-   "sha256": "9dc3ae99d5453d7db5863873aba9a4e9a95c6cb1a556fead0193bb3b3264a8f9"
+   "bytes": 31112,
+   "sha256": "bf8b091252bc359142e552ca7a3adf9217d9ee669f1ab09fd23ce2b1e348dbe0"
   }
  }
 }
