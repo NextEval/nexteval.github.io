@@ -27,6 +27,6 @@ test('the shipped identities module matches the registry for every shipped parti
  assert.equal(JSON.stringify(data),before);
 });
 test('missing future aliases reject instead of leaking route prefixes',()=>{
- assert.throws(()=>labels.modelName({model:'openai/gpt-6.2-sol'}),/Unregistered/);
+ assert.throws(()=>labels.modelName({model:'openai/gpt-7.0-future'}),/Unregistered/);
  assert.notEqual(labels.modelIdentity({model:'gpt-5.6-sol'}).id,labels.modelIdentity({model:'gpt-6.1-sol'}).id);
 });
