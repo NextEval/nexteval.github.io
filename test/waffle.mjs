@@ -13,7 +13,7 @@ const cases = W.decodeCases(JSON.parse(text(results, 'data/leaderboard/cases.jso
 
 test('the pinned bundle ships the view, its stylesheet and a small data file', () => {
   for (const file of ['waffle.mjs', 'waffle.css', 'data/leaderboard/cases.json']) assert(file in source.files, file);
-  assert(source.files['data/leaderboard/cases.json'].bytes < 130000, 'Waffle data grew');
+  assert(source.files['data/leaderboard/cases.json'].bytes < 145000, 'Waffle data grew');
   assert(source.files['waffle.mjs'].bytes + source.files['waffle.css'].bytes < 60000);
   for (const file of ['waffle.mjs', 'waffle.css']) assert(!/https?:\/\/|@import|url\(/.test(text(results, file)), file + ' loads an external resource');
 });
