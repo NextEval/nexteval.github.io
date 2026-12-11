@@ -1,6 +1,6 @@
 {
   "schema": "nexteval.model-identities/1",
-  "version": "2026-12-06",
+  "version": "2026-12-11",
   "policy": "Exact model identity aliases only. Routing prefixes are not model organizations. Original request IDs, participant IDs, provenance and scientific hashes remain unchanged.",
   "presentation_reference": "https://www.terminal-bench-science.ai/",
   "harnesses": {"codex": "Codex", "claude-code": "Claude Code", "scipy": "SciPy", "reference": "Numerical reference"},
@@ -19,6 +19,7 @@
     {"id":"claude-sonnet-5","display_name":"Sonnet 5","family":"Claude","organization":"Anthropic","aliases":["claude-sonnet-5","anthropic/claude-sonnet-5"]},
     {"id":"claude-opus-5-5","display_name":"Opus 5.5","family":"Claude","organization":"Anthropic","aliases":["claude-opus-5-5","anthropic/claude-opus-5-5"]},
     {"id":"claude-fable-5-1","display_name":"Fable 5.1","family":"Claude","organization":"Anthropic","aliases":["claude-fable-5-1","anthropic/claude-fable-5-1"]},
+    {"id":"claude-fable-5-2","display_name":"Fable 5.2","family":"Claude","organization":"Anthropic","aliases":["claude-fable-5-2","anthropic/claude-fable-5-2"]},
     {"id":"claude-haiku-5-5","display_name":"Haiku 5.5","family":"Claude","organization":"Anthropic","aliases":["claude-haiku-5-5","anthropic/claude-haiku-5-5"]},
     {"id":"qwen3.8-flash","display_name":"Qwen 3.8 Flash","family":"Qwen","organization":"Alibaba Cloud","aliases":["qwen3.8-flash","openai/qwen3.8-flash","anthropic/qwen3.8-flash"]},
     {"id":"qwen3.8-max","display_name":"Qwen 3.8 Max","family":"Qwen","organization":"Alibaba Cloud","aliases":["qwen3.8-max","openai/qwen3.8-max","anthropic/qwen3.8-max"]},

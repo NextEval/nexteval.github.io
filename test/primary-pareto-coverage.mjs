@@ -6,17 +6,17 @@ const snapshot=JSON.parse(await readFile(new URL('data/results.json',root),'utf8
 const usage=JSON.parse(await readFile(new URL('data/website-usage.json',root),'utf8'));
 const {paretoData,validateUsage}=await import(new URL('usage.mjs',root));validateUsage(usage);
 const {consumptionView}=await import(new URL('presentation.mjs',root));
-assert.equal(usage.groups.length,244);assert(usage.groups.every(g=>g.runs===276));
-const measured={cost:{"nexteval-u5-perturbed-noisy@1": 54, "nexteval-u5-perturbed-random-nan@1": 52, "nexteval-u5-perturbed-rotated@1": 55, "nexteval-u5-perturbed@1": 53},
- tokens:{"nexteval-u5-perturbed-noisy@1": 55, "nexteval-u5-perturbed-random-nan@1": 53, "nexteval-u5-perturbed-rotated@1": 56, "nexteval-u5-perturbed@1": 54}};
-const displayed={"nexteval-u5-perturbed-noisy@1": 61, "nexteval-u5-perturbed-random-nan@1": 61, "nexteval-u5-perturbed-rotated@1": 61, "nexteval-u5-perturbed@1": 61};
+assert.equal(usage.groups.length,248);assert(usage.groups.every(g=>g.runs===276));
+const measured={cost:{"nexteval-u5-perturbed-noisy@1": 55, "nexteval-u5-perturbed-random-nan@1": 53, "nexteval-u5-perturbed-rotated@1": 56, "nexteval-u5-perturbed@1": 54},
+ tokens:{"nexteval-u5-perturbed-noisy@1": 56, "nexteval-u5-perturbed-random-nan@1": 54, "nexteval-u5-perturbed-rotated@1": 57, "nexteval-u5-perturbed@1": 55}};
+const displayed={"nexteval-u5-perturbed-noisy@1": 62, "nexteval-u5-perturbed-random-nan@1": 62, "nexteval-u5-perturbed-rotated@1": 62, "nexteval-u5-perturbed@1": 62};
 for(const task of snapshot.tasks)for(const metric of ['cost','tokens']){
  assert.equal(paretoData(snapshot,usage,task,metric).points.length,measured[metric][task.task_id]);
  const view=consumptionView(snapshot,usage,task,metric,'',true);
  // DeepSeek V4 Flash has no list price on the 2026-12-02 snapshot date: tokens only, no dollar point.
  assert.equal(view.points.length,displayed[task.task_id]-(metric==='cost'?1:0));assert.equal(view.eligible,displayed[task.task_id]);
 }
-const statuses={"complete": 214, "incomplete": 26, "tokens_only": 4};
+const statuses={"complete": 218, "incomplete": 26, "tokens_only": 4};
 for(const [status,count] of Object.entries(statuses))assert.equal(usage.groups.filter(g=>g.accounting_status===status).length,count);
 for(const group of usage.groups){if(group.usage_known_runs<276)assert.equal(group.total_tokens,null);if(group.cost_known_runs<276)assert.equal(group.total_api_equivalent_cost_usd,null);}
 console.log('Displayed exact accounting coverage and separate token/cost eligibility passed');
@@ -33,4 +33,4 @@ assert.deepEqual([...new Set(usage.groups.filter(g=>g.accounting_status==='token
 const NOTES={'deepseek-v4-flash':['This model version has been retired; no current official price.'],'doubao-seed-2-1-pro-260915':['Provider list price (CNY), recorded 2026-11-28; converted at 6.7079 CNY/USD']};
 for(const g of usage.groups){const model=participants.get(g.participant_id).model.split('/').at(-1);
  assert.deepEqual((g.pricing_sources||[]).filter(s=>typeof s!=='string').map(s=>s.title),NOTES[model]||[],'price note '+g.participant_id);}
-console.log('Every displayed scored group has exact or estimated cost and tokens (one without a 2026-12-06 price); Pareto P/N/R/X 61/61/61/61');
+console.log('Every displayed scored group has exact or estimated cost and tokens (one without a 2026-12-11 price); Pareto P/N/R/X 62/62/62/62');
