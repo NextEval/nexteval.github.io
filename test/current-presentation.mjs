@@ -14,11 +14,11 @@ const RETIRED_SHA256=new Set(['64ba4b3f65ce6c2f4cac781dab96410a11f66cbf0cd0b9c15
  '7482a99d2b91796ac967d8e5ec3e9e431b0761e1e77aa48c46e24dce5004987f','eb7e94572de4acbeac798c59f9a8fa11de946e317c4d79f6428f2cb1876d5e94']);
 const retired=id=>RETIRED_SHA256.has(createHash('sha256').update(id).digest('hex'));
 const harness=id=>snapshot.participants.find(p=>p.participant_id===id).harness;
-test('retired Chinese configurations are not shipped; displayed groups stay 244',()=>{
+test('retired Chinese configurations are not shipped; displayed groups stay 248',()=>{
  assert(snapshot.participants.every(isDisplayed));
  assert(!snapshot.participants.some(p=>retired(p.participant_id)));
  assert(!snapshot.tasks.some(t=>t.members.some(retired)));
- assert.equal(snapshot.tasks.reduce((n,t)=>n+displayedTask(snapshot,t).scores.filter(p=>!['scipy','reference'].includes(harness(p.participant_id))).length,0),244);
+ assert.equal(snapshot.tasks.reduce((n,t)=>n+displayedTask(snapshot,t).scores.filter(p=>!['scipy','reference'].includes(harness(p.participant_id))).length,0),248);
  assert(isDisplayed({model:'qwen3.8-max',effort:'high',harness:'codex'}));
  assert(!isDisplayed({model:'qwen3.8-max',effort:'medium',harness:'codex'}));
  assert(!isDisplayed({model:'mimo-v2.6-pro',effort:'off',harness:'codex'}));
