@@ -1,6 +1,6 @@
 {
   "schema": "nexteval.model-identities/1",
-  "version": "2026-12-11",
+  "version": "2026-12-12",
   "policy": "Exact model identity aliases only. Routing prefixes are not model organizations. Original request IDs, participant IDs, provenance and scientific hashes remain unchanged.",
   "presentation_reference": "https://www.terminal-bench-science.ai/",
   "harnesses": {"codex": "Codex", "claude-code": "Claude Code", "scipy": "SciPy", "reference": "Numerical reference"},
@@ -16,6 +16,7 @@
     {"id":"gpt-6.1-terra","display_name":"GPT-6.1 Terra","family":"GPT","organization":"OpenAI","aliases":["gpt-6.1-terra","openai/gpt-6.1-terra"]},
     {"id":"gpt-6.2-sol","display_name":"GPT-6.2 Sol","family":"GPT","organization":"OpenAI","aliases":["gpt-6.2-sol","openai/gpt-6.2-sol"]},
     {"id":"gpt-6.2-astra","display_name":"GPT-6.2 Astra","family":"GPT","organization":"OpenAI","aliases":["gpt-6.2-astra","openai/gpt-6.2-astra"]},
+    {"id":"gpt-6.3-astra","display_name":"GPT-6.3 Astra","family":"GPT","organization":"OpenAI","aliases":["gpt-6.3-astra","openai/gpt-6.3-astra"]},
     {"id":"claude-sonnet-5","display_name":"Sonnet 5","family":"Claude","organization":"Anthropic","aliases":["claude-sonnet-5","anthropic/claude-sonnet-5"]},
     {"id":"claude-opus-5-5","display_name":"Opus 5.5","family":"Claude","organization":"Anthropic","aliases":["claude-opus-5-5","anthropic/claude-opus-5-5"]},
     {"id":"claude-fable-5-1","display_name":"Fable 5.1","family":"Claude","organization":"Anthropic","aliases":["claude-fable-5-1","anthropic/claude-fable-5-1"]},
