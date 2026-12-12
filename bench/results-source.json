@@ -1,10 +1,10 @@
 {
  "schema": "nexteval.site-source/1",
  "source_repository": "NextEval/nexteval-bench-website",
- "source_commit": "64edb2305234e65351261c5ba324b9a23e0cc127",
- "tag": "site-primary264-20261212",
+ "source_commit": "c2e6dd5da174926199e45b9da316df8be9ead08a",
+ "tag": "site-primary264-ui-20261212",
  "snapshot_id": "web-d2fb1b086ab9f0f7d0705534",
- "manifest_sha256": "436bfc8534114956ba89ec3ea4512ff3aa4e5d933b7b129fa1d37b40d96c97d9",
+ "manifest_sha256": "1c2d54d3d93419480876b1514602dae2e00d9d52d47b089f0c98f6d5108f2f18",
  "displayed_groups": {
   "nexteval-u5-perturbed-noisy@1": 63,
   "nexteval-u5-perturbed-random-nan@1": 63,
@@ -13,25 +13,25 @@
  },
  "release": {
   "repository": "NextEval/nexteval.github.io",
-  "tag": "site-primary264-20261212",
-  "name": "site-results-4506846acf72ad45c0d3ddc98cd4ce67364fbacdb3c31a202533a5f0586d74cd.tar.gz",
-  "url": "https://github.com/NextEval/nexteval.github.io/releases/download/site-primary264-20261212/site-results-4506846acf72ad45c0d3ddc98cd4ce67364fbacdb3c31a202533a5f0586d74cd.tar.gz",
-  "sha256": "4506846acf72ad45c0d3ddc98cd4ce67364fbacdb3c31a202533a5f0586d74cd",
-  "bytes": 66809377,
-  "release_id": 479546461,
-  "asset_id": 870455907
+  "tag": "site-primary264-ui-20261212",
+  "name": "site-results-071ffec03d16059c3a25289eeacafb0e7de250e01f78a5b34fc43cdb5057448d.tar.gz",
+  "url": "https://github.com/NextEval/nexteval.github.io/releases/download/site-primary264-ui-20261212/site-results-071ffec03d16059c3a25289eeacafb0e7de250e01f78a5b34fc43cdb5057448d.tar.gz",
+  "sha256": "071ffec03d16059c3a25289eeacafb0e7de250e01f78a5b34fc43cdb5057448d",
+  "bytes": 66809468,
+  "release_id": 479588642,
+  "asset_id": 870656622
  },
  "hf": {
   "repo_id": "NextEval/nexteval-bench-web",
   "private": true,
-  "revision": "010b81ee5d551731663e41e27bcfd75c50d4e764",
-  "tag": "site-primary264-20261212",
-  "path": "releases/site-primary264-20261212/"
+  "revision": "8671ac6fd951ac087c67e96061af878c7f6b276a",
+  "tag": "site-primary264-ui-20261212",
+  "path": "releases/site-primary264-ui-20261212/"
  },
  "files": {
   "app.mjs": {
-   "bytes": 98603,
-   "sha256": "7679af7564455d5350fd744f1e8d49c2f3c4830aebb692da035ef9dfbb9e2499"
+   "bytes": 98877,
+   "sha256": "b0a6298e1e402bae20ce07c8fc3e6bb14d02f13e1ff6ae0744117480a6a55d81"
   },
   "chart.mjs": {
    "bytes": 10552,
@@ -1810,8 +1810,8 @@
    "sha256": "19e6edb164b199e83f2824b28142411a7f38759e7965d24222c7cce4b8e14141"
   },
   "frontier.mjs": {
-   "bytes": 35796,
-   "sha256": "84a374e1eae214d90fe00c2d2bbc07a971741e24265fac57f9cb88ad7beb049d"
+   "bytes": 35876,
+   "sha256": "3d77422c5c46531f30bac83453b3f674fe803ef65b42d5bca68215521ad22078"
   },
   "icons.mjs": {
    "bytes": 488,
@@ -1882,8 +1882,8 @@
    "sha256": "788569c63ac5d1ad23015e28efc32ec42a4306defd6d9690b8677d2739582810"
   },
   "waffle.mjs": {
-   "bytes": 31112,
-   "sha256": "bf8b091252bc359142e552ca7a3adf9217d9ee669f1ab09fd23ce2b1e348dbe0"
+   "bytes": 31171,
+   "sha256": "0de2bb52727ae747d964b871770514f9d32a320141942efaa207feb7a9ef83a4"
   }
  }
 }
