@@ -42,9 +42,9 @@
           <p>Use Python 3.10 or later. The distribution is <code>nexteval-solver</code>; the import name is <code>nexteval</code>. The only runtime dependency is NumPy (plus the small <code>tomli</code> parser on Python 3.10). The built-in provider clients use the standard library, so no model SDK is needed for them.</p>
           <div class="code-block"><pre aria-label="Installation commands" tabindex="0"><code>python3 -m venv .venv
 source .venv/bin/activate
-python -m pip install nexteval-solver
+python -m pip install https://github.com/NextEval/nexteval-solver/releases/download/v1.0.0/nexteval_solver-1.0.0-py3-none-any.whl
 python -c "import nexteval; print(nexteval.__version__)"</code></pre></div>
-          <p>The last command prints <code>1.0.0</code>. On Windows PowerShell, create the environment with <code>py -m venv .venv</code> and activate it with <code>.venv\Scripts\Activate.ps1</code>. The Claude Code adapter is an optional extra: <code>python -m pip install "nexteval-solver[claude-code]"</code>. Source, issues and the changelog are in the <a href="https://github.com/NextEval/nexteval-solver" target="_blank" rel="noopener">repository on GitHub</a>.</p>
+          <p>The last command prints <code>1.0.0</code>. On Windows PowerShell, create the environment with <code>py -m venv .venv</code> and activate it with <code>.venv\Scripts\Activate.ps1</code>. Source, issues and the changelog are in the <a href="https://github.com/NextEval/nexteval-solver" target="_blank" rel="noopener">repository on GitHub</a>.</p>
           <!--@else-->
           <p class="release-line"><span class="badge">Release: coming soon</span>NextEval Solver 1.0 is not public yet. The install command and the repository link appear here with the release.</p>
           <p>The solver needs Python 3.10 or later, and its only runtime dependency is NumPy (plus the small <code>tomli</code> parser on Python 3.10). The import name is <code>nexteval</code>. The built-in provider clients use the standard library, so no model SDK is needed for them. The rest of this guide describes the interface of the release.</p>
@@ -135,7 +135,10 @@ runner = FallbackRunner(CodexTaskRunner(model="your-model-id", effort="medium"))
 result = minimize(fun, x0, runner=runner, options={"maxfev": 100, "wall_time_limit_s": 3600})</code></pre></div>
           <p>For a Responses-compatible endpoint, pass <code>base_url</code> and <code>env_from={"OPENAI_API_KEY": "MY_PROVIDER_API_KEY"}</code>; <code>env_from</code> holds the names of environment variables, not secret values. Shell, browser, project instructions, plugins and other ambient tools of the CLI are disabled for the session. This is a trusted local harness, not an operating-system sandbox.</p>
           <h3>Claude Code adapter</h3>
-          <p><code>ClaudeCodeTaskRunner</code> runs a whole solve through the Claude Agent SDK and serves the same tools to it. <!--@if SOLVER_RELEASED-->Install the optional extra with <code>python -m pip install "nexteval-solver[claude-code]"</code>. <!--@else-->It is an optional extra of the package. <!--@endif-->Without an explicit endpoint, the SDK uses the existing Claude Code authentication and environment.</p>
+          <p><code>ClaudeCodeTaskRunner</code> runs a whole solve through the Claude Agent SDK and serves the same tools to it. Without an explicit endpoint, the SDK uses the existing Claude Code authentication and environment.</p>
+          <!--@if SOLVER_RELEASED-->
+          <div class="code-block"><pre aria-label="Install the optional Claude Code adapter" tabindex="0"><code>python -m pip install "nexteval-solver[claude-code] @ https://github.com/NextEval/nexteval-solver/releases/download/v1.0.0/nexteval_solver-1.0.0-py3-none-any.whl"</code></pre></div>
+          <!--@else--><p>It is an optional extra of the package.</p><!--@endif-->
           <div class="code-block"><pre data-language="python" aria-label="Claude Code adapter example" tabindex="0"><code>from nexteval import ClaudeCodeTaskRunner, FallbackRunner, minimize
 
 runner = FallbackRunner(ClaudeCodeTaskRunner(model="your-model-id", effort="medium", max_turns=200))

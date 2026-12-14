@@ -124,7 +124,7 @@ test('the Solver section presents the final solver only', () => {
 test('SOLVER_RELEASED chooses between the release items and "coming soon"', () => {
   assert.deepEqual(FLAG_NAMES, ['SOLVER_RELEASED']);
   assert.equal(typeof flags.SOLVER_RELEASED, 'boolean');
-  const RELEASE_ITEMS = [/pip install "?nexteval-solver/, /github\.com\/NextEval\/nexteval-solver/, /v1\.0\.0|Release <b>1\.0\.0<\/b>|Release 1\.0\.0/];
+  const RELEASE_ITEMS = [/pip install [^\n<]*nexteval-solver/, /github\.com\/NextEval\/nexteval-solver/, /v1\.0\.0|Release <b>1\.0\.0<\/b>|Release 1\.0\.0/];
   for (const page of PAGES) {
     const raw = sourcePage(page);
     assert(raw.includes('<!--@if SOLVER_RELEASED-->'), page);
@@ -135,9 +135,15 @@ test('SOLVER_RELEASED chooses between the release items and "coming soon"', () =
     assert(RELEASE_ITEMS[2].test(after), page);
     assert.equal(built(page).includes('Release: coming soon'), !flags.SOLVER_RELEASED, page);
   }
-  for (const page of SOLVER) for (const item of RELEASE_ITEMS.slice(0, 2)) assert(item.test(renderPage(sourcePage(page), { SOLVER_RELEASED: true })) || page === 'solver/guide/index.html' || item === RELEASE_ITEMS[0], `${page} ${item}`);
-  const landing = renderPage(sourcePage('solver/index.html'), { SOLVER_RELEASED: true });
-  assert(landing.includes('python -m pip install nexteval-solver') && landing.includes('https://github.com/NextEval/nexteval-solver'));
+  const repo = 'https://github.com/NextEval/nexteval-solver';
+  const wheel = `${repo}/releases/download/v1.0.0/nexteval_solver-1.0.0-py3-none-any.whl`;
+  for (const page of SOLVER) {
+    const html = renderPage(sourcePage(page), { SOLVER_RELEASED: true });
+    assert(links(html).includes(repo), page);
+    if (page === 'solver/api/index.html') assert(links(html).includes('../guide/#installation'));
+    else assert(html.includes(`python -m pip install ${wheel}`), page);
+    if (page === 'solver/guide/index.html') assert(html.includes(`"nexteval-solver[claude-code] @ ${wheel}"`));
+  }
   assert.throws(() => renderPage('<!--@if UNKNOWN-->x<!--@endif-->', flags), /Unknown build flag/);
   assert.throws(() => readFlags({ SOLVER_RELEASED: 'maybe' }), /true or false/);
   assert.equal(readFlags({ SOLVER_RELEASED: 'true' }).SOLVER_RELEASED, true);
