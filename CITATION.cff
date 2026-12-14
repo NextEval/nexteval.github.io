@@ -1,0 +1,55 @@
+cff-version: 1.2.0
+message: "If you use NextEval Bench or the NextEval Solver, please cite the paper below."
+title: "NextEval: An Agent-Based Solver and Benchmark for Derivative-Free Optimization"
+abstract: >-
+  NextEval is an agent-based derivative-free optimization (DFO) solver in which a
+  large language model selects, configures, and switches among stateful numerical
+  methods within a single solve, together with NextEval Bench, a benchmark protocol
+  that compares agent configurations on shared DFO tasks under matched evaluation
+  budgets and information constraints.
+type: software
+authors:
+  - given-names: Shuo
+    family-names: Chen
+  - given-names: Li
+    family-names: Cui
+  - given-names: Cunxin
+    family-names: Huang
+  - given-names: Ya-Feng
+    family-names: Liu
+  - given-names: Minghang
+    family-names: Xie
+  - given-names: Meng
+    family-names: Xu
+  - given-names: Zaikun
+    family-names: Zhang
+repository-code: "https://github.com/NextEval/nexteval.github.io"
+url: "https://nexteval.github.io/bench/"
+keywords:
+  - derivative-free optimization
+  - black-box optimization
+  - benchmark
+  - large language model agents
+  - agent evaluation
+license: MIT
+preferred-citation:
+  type: article
+  title: "NextEval: An Agent-Based Solver and Benchmark for Derivative-Free Optimization"
+  authors:
+    - given-names: Shuo
+      family-names: Chen
+    - given-names: Li
+      family-names: Cui
+    - given-names: Cunxin
+      family-names: Huang
+    - given-names: Ya-Feng
+      family-names: Liu
+    - given-names: Minghang
+      family-names: Xie
+    - given-names: Meng
+      family-names: Xu
+    - given-names: Zaikun
+      family-names: Zhang
+  year: 2026
+  journal: "arXiv preprint arXiv:2610.36553"
+  url: "https://arxiv.org/abs/2610.36553"
