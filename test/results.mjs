@@ -43,7 +43,8 @@ for (const removed of ['scripts/', 'test/', 'audit/', 'README.md', 'site-flags.j
   assert(!published.some(path => path === removed || path.startsWith(removed)), 'Removed file is still published: ' + removed);
 for (const page of ['index.html', 'bench/index.html', 'bench/archive.html', 'bench/ten-repeat.html', 'bench/results/index.html']) {
   const text = await readFile(join(site, page), 'utf8');
-  for (const pattern of [/download/i, /evidence/i, /provenance/i, /nexteval-bench-data/, /github\.com\/NextEval\/nexteval-bench"/, /usage-estimates/])
+  // nexteval-bench is public since 1.0, so pages may link it; nexteval-bench-data is not.
+  for (const pattern of [/download/i, /evidence/i, /provenance/i, /nexteval-bench-data/, /usage-estimates/])
     assert(!pattern.test(text), `${page} ${pattern}`);
 }
 console.log(JSON.stringify({ published: published.length, ...(await checkSite(join(site, 'bench/results'))) }));

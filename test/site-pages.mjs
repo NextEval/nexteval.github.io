@@ -65,7 +65,7 @@ test('wherever the two products are listed together, Bench comes first and Solve
   for (const released of [false, true]) {
     const list = /<dl class="def-list">([\s\S]*?)<\/dl>/.exec(renderPage(sourcePage('index.html'), { SOLVER_RELEASED: released }))[1];
     const terms = [...list.matchAll(/<dt>([^<]+)<\/dt>/g)].map(m => m[1]);
-    assert.deepEqual(terms, released ? ['Code', 'Results', 'Solver', 'Website'] : ['Code', 'Results', 'Website']);
+    assert.deepEqual(terms, released ? ['Code', 'Results', 'Bench', 'Solver', 'Website'] : ['Code', 'Results', 'Bench', 'Website']);
   }
 });
 
@@ -136,13 +136,12 @@ test('SOLVER_RELEASED chooses between the release items and "coming soon"', () =
     assert.equal(built(page).includes('Release: coming soon'), !flags.SOLVER_RELEASED, page);
   }
   const repo = 'https://github.com/NextEval/nexteval-solver';
-  const wheel = `${repo}/releases/download/v1.0.0/nexteval_solver-1.0.0-py3-none-any.whl`;
   for (const page of SOLVER) {
     const html = renderPage(sourcePage(page), { SOLVER_RELEASED: true });
     assert(links(html).includes(repo), page);
     if (page === 'solver/api/index.html') assert(links(html).includes('../guide/#installation'));
-    else assert(html.includes(`python -m pip install ${wheel}`), page);
-    if (page === 'solver/guide/index.html') assert(html.includes(`"nexteval-solver[claude-code] @ ${wheel}"`));
+    else assert(html.includes('python -m pip install nexteval-solver'), page);
+    if (page === 'solver/guide/index.html') assert(html.includes('"nexteval-solver[claude-code]"'));
   }
   assert.throws(() => renderPage('<!--@if UNKNOWN-->x<!--@endif-->', flags), /Unknown build flag/);
   assert.throws(() => readFlags({ SOLVER_RELEASED: 'maybe' }), /true or false/);
@@ -168,7 +167,10 @@ test('the overview states what NextEval is, links both products and shows the pi
   assert.equal(html.includes('href="bench/#waffle"'), 'waffle.mjs' in source.files);
   // Outside links: the same two public addresses the site already published, nothing else.
   const external = [...new Set(links(html).filter(h => /^https?:/.test(h)))].sort();
-  assert.deepEqual(external, ['https://github.com/NextEval', 'https://github.com/NextEval/nexteval.github.io', ...(flags.SOLVER_RELEASED ? ['https://github.com/NextEval/nexteval-solver'] : [])].sort());
+  assert.deepEqual(external, ['https://github.com/NextEval', 'https://github.com/NextEval/nexteval-bench',
+    'https://github.com/NextEval/nexteval-bench/blob/main/BENCHMARK-SPEC.md',
+    'https://github.com/NextEval/nexteval.github.io',
+    ...(flags.SOLVER_RELEASED ? ['https://github.com/NextEval/nexteval-solver'] : [])].sort());
 });
 
 test('pages need no script for their content, load nothing from other hosts and carry text alternatives', () => {
