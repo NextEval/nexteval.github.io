@@ -1,6 +1,6 @@
 {
   "schema": "nexteval.model-identities/1",
-  "version": "2026-12-12",
+  "version": "2026-12-15",
   "policy": "Exact model identity aliases only. Routing prefixes are not model organizations. Original request IDs, participant IDs, provenance and scientific hashes remain unchanged.",
   "presentation_reference": "https://www.terminal-bench-science.ai/",
   "harnesses": {"codex": "Codex", "claude-code": "Claude Code", "scipy": "SciPy", "reference": "Numerical reference"},
@@ -27,7 +27,8 @@
     {"id":"qwen4-max","display_name":"Qwen 4 Max","family":"Qwen","organization":"Alibaba Cloud","aliases":["qwen4-max","openai/qwen4-max","anthropic/qwen4-max","alibaba/qwen4-max"]},
     {"id":"deepseek-v4-flash","display_name":"DeepSeek V4 Flash","family":"DeepSeek","organization":"DeepSeek","aliases":["deepseek-v4-flash","openai/deepseek-v4-flash","anthropic/deepseek-v4-flash"]},
     {"id":"deepseek-v4-pro","display_name":"DeepSeek V4 Pro","family":"DeepSeek","organization":"DeepSeek","aliases":["deepseek-v4-pro","openai/deepseek-v4-pro","anthropic/deepseek-v4-pro"]},
-    {"id":"deepseek-v4.1-flash","display_name":"DeepSeek V4.1 Flash","family":"DeepSeek","organization":"DeepSeek","aliases":["deepseek-v4.1-flash","openai/deepseek-v4.1-flash","anthropic/deepseek-v4.1-flash"]},
+    {"id":"deepseek-v4.1-flash","display_name":"DeepSeek V4.1 Flash (1017)","family":"DeepSeek","organization":"DeepSeek","aliases":["deepseek-v4.1-flash","openai/deepseek-v4.1-flash","anthropic/deepseek-v4.1-flash"]},
+    {"id":"deepseek-v4.1-flash-1214","display_name":"DeepSeek V4.1 Flash (1214)","family":"DeepSeek","organization":"DeepSeek","aliases":["deepseek-v4.1-flash-1214","anthropic/deepseek-v4.1-flash-1214"]},
     {"id":"glm-5.3","display_name":"GLM 5.3","family":"GLM","organization":"Z.ai","aliases":["glm-5.3","openai/glm-5.3","anthropic/glm-5.3"]},
     {"id":"glm-5.3-flash","display_name":"GLM 5.3 Flash","family":"GLM","organization":"Z.ai","aliases":["glm-5.3-flash","openai/glm-5.3-flash","anthropic/glm-5.3-flash"]},
     {"id":"glm-5.4","display_name":"GLM 5.4","family":"GLM","organization":"Z.ai","aliases":["glm-5.4","openai/glm-5.4","anthropic/glm-5.4","zhipu/glm-5.4"]},
